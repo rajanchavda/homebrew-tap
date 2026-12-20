@@ -1,6 +1,6 @@
 cask "readme" do
-  version "1.8"
-  sha256 "b23ca8b5fada3c3d8e3e8adcc02a169782ead06af08ded12bcc77de1c67405c5"
+  version "1.9"
+  sha256 "6a361edcee2ad6834ff96e1212d651ccbe8a0d1990f88e2c46299087e7fb8d2c"
 
   url "https://github.com/rajanchavda/readme/releases/download/v#{version}/Readme-#{version}.dmg"
   name "Readme"
